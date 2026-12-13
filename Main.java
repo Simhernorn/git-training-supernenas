@@ -1,4 +1,3 @@
-package git-training-supernenas;
 
 public class Main {
 

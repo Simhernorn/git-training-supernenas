@@ -1,4 +1,4 @@
-package git-training-supernenas;
+
 
 import java.io.BufferedReader;
 import java.io.File;
