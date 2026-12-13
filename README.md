@@ -22,4 +22,4 @@ De momento, esta seccion esta destinada a mostrar que rama ha de usar cada uno. 
 | Samu | feature/tecnologias |
 | Joan | feature/miembros |
 
-Descripción: Aplicación para gestionar equipos de desarrollo
+Descripcion: Herramienta colaborativa desarrollada en Java.
