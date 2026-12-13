@@ -21,3 +21,5 @@ De momento, esta seccion esta destinada a mostrar que rama ha de usar cada uno. 
 | Hugo | feature/menu |
 | Samu | feature/tecnologias |
 | Joan | feature/miembros |
+
+Descripcion: Herramienta colaborativa desarrollada en Java.
