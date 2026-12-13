@@ -21,6 +21,7 @@ public class Menu {
             System.out.println("2. Ver tecnologias");
             System.out.println("3. Ver informacion del proyecto");
             System.out.println("4. Ver informacion del equipo");
+            System.out.println("5. Ver estadisticas del equipo");
             System.out.println("0. Salir");
 
             System.out.print("\nSeleccione una opcion: ");
@@ -47,6 +48,11 @@ public class Menu {
                 case 4:
                     Info infoREADME = new Info();
                     infoREADME.mostrarREADME();
+                    break;
+
+                case 5:
+                    Estadisticas estadisticas = new Estadisticas();
+                    estadisticas.mostrarEstadisticas();
                     break;
 
                 case 0:
