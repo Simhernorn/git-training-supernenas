@@ -25,7 +25,7 @@ public class Menu {
 
             System.out.print("\nSeleccione una opcion: ");
 
-            opcion = scanner.nextInt();
+            opcion = leerOpcion();
 
             switch (opcion) {
 
