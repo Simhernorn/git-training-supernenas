@@ -25,7 +25,7 @@ public class Menu {
 
             System.out.print("\nSeleccione una opcion: ");
 
-            opcion = scanner.nextInt();
+            opcion = leerOpcion();
 
             switch (opcion) {
 
@@ -60,5 +60,17 @@ public class Menu {
         } while (opcion != 0);
 
         scanner.close();
+    }
+
+    // Lee la opcion del menu. Si no es un numero, avisa y devuelve -1
+    // para que se trate como opcion invalida en lugar de cerrar el programa.
+    private int leerOpcion() {
+        if (scanner.hasNextInt()) {
+            return scanner.nextInt();
+        }
+
+        scanner.next(); // descarta la entrada no numerica
+        System.out.println("Debe introducir un numero.");
+        return -1;
     }
 }
